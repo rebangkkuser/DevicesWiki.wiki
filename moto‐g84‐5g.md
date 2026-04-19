@@ -1,5 +1,5 @@
 # Motorola Moto G84 5G
-![bangkk](https://wiki.lineageos.org/images/devices/bangkk.png)
+![bangkk](https://raw.githubusercontent.com/rebangkkuser/DevicesWiki/refs/heads/main/assets/bangkk.png)
 
 Specifications:
 #### Processor, GPU 

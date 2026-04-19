@@ -2,7 +2,7 @@
 A simple Wiki of devices like Motorola, Samsung, and others!
 Vendors:
 
-[Motorola](chrome://dino)
+[Motorola](https://github.com/rebangkkuser/DevicesWiki/wiki/motorola)
 
 [Samsung](chrome://dino)
 

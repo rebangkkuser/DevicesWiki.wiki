@@ -1,0 +1,1 @@
+# Motorola vendor for DevicesWiki

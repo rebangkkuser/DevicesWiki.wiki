@@ -4,6 +4,6 @@ Vendors:
 
 [Motorola](https://github.com/rebangkkuser/DevicesWiki/wiki/motorola)
 
-[Samsung](chrome://dino)
+[Samsung](https://github.com/rebangkkuser/DevicesWiki/wiki/samsung)
 
 [Xiaomi](chrome://dino)

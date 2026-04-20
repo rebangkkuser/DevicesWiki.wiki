@@ -26,5 +26,5 @@ HyperOS, up to HyperOS 3
 - 68B colors 
 #### Notes
 ##### This device have multiple variants:
-[REDMI Turbo 3](chrome://dino)
+[REDMI Turbo 3 5G](https://github.com/rebangkkuser/DevicesWiki/wiki/xiaomi%E2%80%90redmi%E2%80%90turbo%E2%80%903)
 ###### end

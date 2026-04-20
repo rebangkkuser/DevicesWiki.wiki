@@ -13,4 +13,4 @@ Vendors:
 ```bash
 git clone https://github.com/rebangkkuser/DevicesWiki.wiki.git
 ```
-Support: [Issues](https://github.com/rebangkkuser/DevicesWiki/Issues)
+Support: [Issues](https://github.com/rebangkkuser/DevicesWiki/issues)

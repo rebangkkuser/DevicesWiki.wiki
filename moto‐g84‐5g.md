@@ -1,4 +1,4 @@
-# Motorola Moto G84 5G
+# Motorola Moto G84 5G (bangkk)
 ![bangkk](https://raw.githubusercontent.com/rebangkkuser/DevicesWiki/refs/heads/main/assets/bangkk.png)
 
 Specifications:

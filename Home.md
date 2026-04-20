@@ -8,3 +8,9 @@ Vendors:
 [Samsung](https://github.com/rebangkkuser/DevicesWiki/wiki/samsung)
 
 [Xiaomi](chrome://dino)
+
+# Cloning the Wiki (for local use)
+```bash
+git clone https://github.com/rebangkkuser/DevicesWiki.wiki.git
+```
+Support: [Issues](https://github.com/rebangkkuser/DevicesWiki/Issues)

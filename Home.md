@@ -9,7 +9,7 @@ Vendors:
 
 [Samsung](https://github.com/rebangkkuser/DevicesWiki/wiki/samsung)
 
-[Xiaomi](chrome://dino)
+[Xiaomi](https://github.com/rebangkkuser/DevicesWiki/wiki/xiaomi)
 
 # Cloning the Wiki (for local use)
 ```bash

@@ -4,7 +4,7 @@
 Specifications:
 #### Processor, GPU 
 - MediaTek (MTK) Dimensity™ 7020 (6 nm)
-- MediaTek (MTK) Adreno™ 619
+- MediaTek (MTK) IMG™ BXM-8-256
 #### Camera
 - 2 cameras
 - 50MP main camera

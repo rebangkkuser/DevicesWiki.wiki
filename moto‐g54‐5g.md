@@ -26,4 +26,6 @@ Specifications:
 - FHD+ (1080x2400), 6.5 inch
 - 405 ppi
 - 1B colors
+#### Device added by
+- KultrinhaGihub
 ##### end

@@ -26,5 +26,5 @@ HyperOS China, up to HyperOS China 3
 - 68B colors 
 #### Notes
 ##### This device have multiple variants:
-[POCO F6 5G](chrome://dino)
+[POCO F6 5G](https://github.com/rebangkkuser/DevicesWiki/wiki/xiaomi%E2%80%90poco%E2%80%90f6)
 ###### end

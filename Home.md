@@ -1,5 +1,6 @@
 # DevicesWiki
 ![WikiBanner](https://github.com/rebangkkuser/DevicesWiki/blob/main/readme_assets/banner.png)
+[Markdown logo](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
 A simple Wiki of devices like Motorola, Samsung, and others!
 Vendors:
 

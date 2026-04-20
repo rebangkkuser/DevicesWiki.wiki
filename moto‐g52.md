@@ -1,4 +1,4 @@
-# Motorola Moto G52
+# Motorola Moto G52 (rhode)
 ![rhode](https://raw.githubusercontent.com/rebangkkuser/DevicesWiki/refs/heads/main/assets/rhode.png)
 #### Processor, GPU
 - Qualcomm (QTI) SM6225 Snapdragon 680 (6nm)

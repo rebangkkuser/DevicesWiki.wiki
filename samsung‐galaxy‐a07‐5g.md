@@ -1,4 +1,4 @@
-# Samsung Galaxy A07 (5G) (a07ub)
+# Samsung Galaxy A07 (5G) (a07x)
 ![a07ub](https://raw.githubusercontent.com/rebangkkuser/DevicesWiki/refs/heads/main/assets/a07ub.png)
 Specifications:
 #### Processor, GPU
